@@ -2,9 +2,9 @@ const canvas = document.getElementById("game");
 const ctx = canvas.getContext("2d");
 
 const ASSETS = {
-  bunny: "assets/bunny-boss.jpg",
-  bear: "assets/bear-hug.jpg",
-  cat: "assets/cat-bow.jpg",
+  bunny: "assets/characters/bunny-run-cutout.png",
+  bear: "assets/characters/bear-umbrella-cutout.png",
+  cat: "assets/characters/cat-cheer-cutout.png",
   dumpling: "assets/characters/dumpling-cutout.png",
   bunnyRun: "assets/characters/bunny-run-cutout.png",
   bearRun: "assets/characters/bear-umbrella-cutout.png",
