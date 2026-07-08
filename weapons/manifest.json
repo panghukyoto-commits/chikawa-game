@@ -1,0 +1,42 @@
+[
+  {
+    "id": "blaster",
+    "name": "糖果弹枪",
+    "file": "candy-blaster.png"
+  },
+  {
+    "id": "carrot",
+    "name": "胡萝卜导弹",
+    "file": "carrot-missile.png"
+  },
+  {
+    "id": "bow",
+    "name": "蝴蝶结波",
+    "file": "ribbon-wave.png"
+  },
+  {
+    "id": "aura",
+    "name": "抱抱光环",
+    "file": "hug-aura.png"
+  },
+  {
+    "id": "mine",
+    "name": "跳跳糖雷",
+    "file": "popping-mine.png"
+  },
+  {
+    "id": "orbit",
+    "name": "曲奇卫星",
+    "file": "cookie-orbit.png"
+  },
+  {
+    "id": "milkTeaWand",
+    "name": "奶茶法杖",
+    "file": "milk-tea-wand.png"
+  },
+  {
+    "id": "chocolateBoomerang",
+    "name": "巧克力回旋镖",
+    "file": "chocolate-boomerang.png"
+  }
+]
